@@ -1,0 +1,18 @@
+[project]
+name = "red-zone"
+version = "0.1.0"
+description = "Streaming detection engine for ticket-drop bot and credential-stuffing attacks"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+redzone = "redzone.cli:main"
+
+[tool.setuptools]
+packages = ["redzone"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
